@@ -1,0 +1,13 @@
+{
+  "name": "rspack-repro-incremental-side-effects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "devDependencies": {
+    "@rspack/core": "2.1.4"
+  },
+  "packageManager": "pnpm@11.8.0"
+}
